@@ -1,0 +1,17 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #f4f6f8;
+}
+
+.App {
+  min-height: 100%;
+}
+
+/* Simple utility */
+.container-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
